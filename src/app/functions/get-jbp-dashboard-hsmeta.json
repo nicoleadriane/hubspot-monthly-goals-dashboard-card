@@ -1,0 +1,12 @@
+{
+  "uid": "function-get-jbp-dashboard",
+  "type": "app-function",
+  "config": {
+    "entrypoint": "/app/functions/getJbpDashboard.js",
+    "endpoint": {
+      "path": "/api/get-jbp-dashboard",
+      "methods": ["POST"]
+    },
+    "secretKeys": []
+  }
+}

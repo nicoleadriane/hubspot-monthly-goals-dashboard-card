@@ -1,0 +1,12 @@
+{
+  "uid": "card-jbp-mensal",
+  "type": "card",
+  "config": {
+    "name": "Análise mensal JBP",
+    "location": "crm.record.tab",
+    "entrypoint": "/app/cards/JbpMensalCard.jsx",
+    "objectTypes": [
+      "deals"
+    ]
+  }
+}

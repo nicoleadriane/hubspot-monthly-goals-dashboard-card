@@ -1,0 +1,27 @@
+{
+  "uid": "app-monthly-goals-dashboard",
+  "type": "app",
+  "config": {
+    "description": "Deal record card showing planned vs. actual vs. remaining budget, month by month.",
+    "name": "Monthly Goals Dashboard",
+    "distribution": "private",
+    "auth": {
+      "type": "static",
+      "requiredScopes": [
+        "oauth",
+        "crm.objects.deals.read",
+        "crm.objects.custom.read",
+        "crm.schemas.custom.read"
+      ],
+      "optionalScopes": [],
+      "conditionallyRequiredScopes": []
+    },
+    "permittedUrls": {
+      "fetch": [
+        "https://api.hubapi.com"
+      ],
+      "iframe": [],
+      "img": []
+    }
+  }
+}
